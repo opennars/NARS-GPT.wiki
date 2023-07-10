@@ -38,8 +38,13 @@ pkg install mpv
 ```
 
 To utilize it, after line 156, Linux:
+
 ```answer=RET_DICT["GPT_Answer"]; os.system(f"echo -n '{answer}' | gtts-cli - | ffplay -loglevel quiet -autoexit -nodisp -");```
+
 or for Android:
+
 ```answer=RET_DICT["GPT_Answer"]; os.system(f"echo -n '{answer}' | gtts-cli - | mpv -");```
+
 or for Mac: (as afplay doesn't support streaming)
+
 ```answer=RET_DICT["GPT_Answer"]; os.system(f"echo -n '{answer}' | gtts-cli - > SPEECH && afplay SPEECH && rm SPEECH");```
