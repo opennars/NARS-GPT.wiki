@@ -41,7 +41,7 @@ To utilize it, after line 156, Linux:
 
 ```answer=RET_DICT["GPT_Answer"]; os.system(f"echo -n '{answer}' | gtts-cli - | ffplay -loglevel quiet -autoexit -nodisp -");```
 
-or for Android:
+or for Android (same also works on GNU/Linux but ffplay is more commonly pre-installed there):
 
 ```answer=RET_DICT["GPT_Answer"]; os.system(f"echo -n '{answer}' | gtts-cli - | mpv -");```
 
