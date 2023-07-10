@@ -27,7 +27,7 @@ pip install nltk
 pkg install git
 git clone https://github.com/opennars/NARS-GPT
 cd NARS-GPT
-sh build.sh
+sh build.sh`
 
 Finally, to have speech output support:
 pip install gTTS
